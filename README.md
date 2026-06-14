@@ -1,4 +1,3 @@
-# Decodelabs-internship
 # Cleaning and Exploratory Data Analysis (EDA)
 
 This project focuses on data cleaning and Exploratory Data Analysis (EDA) using Python and Jupyter Notebook.
